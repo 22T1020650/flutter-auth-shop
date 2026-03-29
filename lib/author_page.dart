@@ -60,7 +60,7 @@ class AuthorPage extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 const Text(
-                  'Sinh viên thực hiện bài tập Flutter',
+                  'Công nghệ thông tin',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     color: Colors.white70,
@@ -68,28 +68,12 @@ class AuthorPage extends StatelessWidget {
                     height: 1.5,
                   ),
                 ),
-                const SizedBox(height: 18),
-                Container(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-                  decoration: BoxDecoration(
-                    color: Colors.white.withOpacity(0.18),
-                    borderRadius: BorderRadius.circular(999),
-                  ),
-                  child: const Text(
-                    'Flutter Developer Project',
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontWeight: FontWeight.w600,
-                    ),
-                  ),
-                ),
               ],
             ),
           ),
           const SizedBox(height: 20),
           const Text(
-            'Thông tin chi tiết',
+            'Thông tin sinh viên',
             style: TextStyle(
               fontSize: 20,
               fontWeight: FontWeight.w800,
@@ -98,24 +82,24 @@ class AuthorPage extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           _infoCard(
-            icon: Icons.menu_book_rounded,
-            title: 'Môn học',
-            value: 'Lập trình thiết bị di động',
+            icon: Icons.numbers_outlined,
+            title: 'Mã số sinh viên',
+            value: '22T1020650',
           ),
           _infoCard(
-            icon: Icons.assignment_outlined,
-            title: 'Đề tài',
-            value: 'Ứng dụng đăng nhập và bán hàng',
+            icon: Icons.phone_outlined,
+            title: 'Số điện thoại',
+            value: '0782537720',
           ),
           _infoCard(
-            icon: Icons.code_rounded,
-            title: 'Công nghệ',
-            value: 'Flutter, Dio, DummyJSON, SharedPreferences',
+            icon: Icons.email_outlined,
+            title: 'Email trường',
+            value: '22T1020650@husc.edu.vn',
           ),
           _infoCard(
-            icon: Icons.dashboard_customize_outlined,
-            title: 'Chức năng',
-            value: 'Đăng nhập, đăng ký, hồ sơ, sản phẩm, giỏ hàng',
+            icon: Icons.school_outlined,
+            title: 'Trường',
+            value: 'Trường Đại học Khoa học - Đại học Huế',
           ),
         ],
       ),
